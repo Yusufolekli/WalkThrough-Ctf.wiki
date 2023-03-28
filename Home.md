@@ -13,7 +13,7 @@ uygulama, doğru pin olması durumunda sağladığımız pin ile bir gönderi is
 
 ![correct_pin](https://user-images.githubusercontent.com/78598550/227926395-ed1f860d-4966-4db2-87e4-5a4045114b6f.png)
 
-Bu sayede bayrağa ulaşmış oluyoruz.
+Doğru Pin kodunu girdik ve bu sayede bayrağa ulaşmış oluyoruz.
 
 ![trapped_source_flag](https://user-images.githubusercontent.com/78598550/227926673-f0a6a438-2770-403e-ace5-75f0bafdec42.png)
 
